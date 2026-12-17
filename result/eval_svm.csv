@@ -1,0 +1,10 @@
+features,auc,auc_sd
+whole beat,0.887,0.012
+timing,0.832,0.013
+P,0.772,0.022
+QRS,0.809,0.011
+J,0.715,0.021
+ST,0.716,0.014
+T,0.626,0.023
+"whole beat, real through autoencoders",0.872,0.007
+control: real vs real,0.722,0.047

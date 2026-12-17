@@ -1,0 +1,6 @@
+channel,shape_error_uV,length_ms_median,length_error_ms,r_pos_error_ms
+P,27.11,195.0,3.8,
+QRS,174.02,74.0,6.78,3.17
+J,53.47,40.0,0.82,
+ST,26.32,33.0,3.57,
+T,48.17,224.0,4.84,
